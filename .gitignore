@@ -1,0 +1,13 @@
+# Node
+node_modules/
+dist/
+.env
+.vscode/
+
+# Python / Django
+*.pyc
+__pycache__/
+db.sqlite3
+.env
+*.log
+venv/
